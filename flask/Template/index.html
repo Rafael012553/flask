@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pizzaria</title>
+</head>
+<body>
+
+    <h1>{{ sabor }}</h1>
+
+    {% if imagem %}
+        <img src="{{ url_for('static', filename=imagem) }}" width="300">
+    {% endif %}
+
+</body>
+</html>
